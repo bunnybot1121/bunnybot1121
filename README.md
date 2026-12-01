@@ -44,7 +44,7 @@ More: [UIVault](https://uivault1121.vercel.app) (41+ UI styles with one-click CS
 - **Co-authored:** 145-rule safety-weighted NLP priority framework (NagarSevak)
 - **Top 25:** HACKVERSE 2026
 - **Top 100:** HACKHAZARDS '26
-- **Presented:** SCOE Avishkar 2026
+- **Presented:** SCOE Avishkar 2025
 
 ## Leadership
 
