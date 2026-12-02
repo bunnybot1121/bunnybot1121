@@ -17,7 +17,7 @@ Computer Engineering student at SCOE, Navi Mumbai (University of Mumbai, 2028, C
 | Project | What it does | Stack | Highlights |
 |---|---|---|---|
 | **BUPI** | AI companion and local-first robot/IoT orchestrator. Tracks emotional state across sessions and uses it to drive behavior. | Python, Electron, Ollama, CrewAI, MQTT, ESP32 | ~350–700 ms voice-to-hardware latency on a real rig. Safety validator blocks motor commands on unsafe sensor readings. |
-| **NagarSevak** | AI municipal complaint platform for NMMC with citizen, admin and field-worker portals. | NLP, React, Vercel | 145-signal safety-weighted priority engine. Co-authored research paper. Presented at SCOE Avishkar 2026. [Citizen portal](https://citizenz.vercel.app) |
+| **NagarSevak** | AI municipal complaint platform for NMMC with citizen, admin and field-worker portals. | NLP, React, Vercel | 145-signal safety-weighted priority engine. Co-authored research paper. Presented at SCOE Avishkar 2025. [Citizen portal](https://citizenz.vercel.app) |
 | **SPECTRA** | Infrared-to-RGB colorization of Landsat 9 satellite imagery (ISRO BAH 2026). | CLAHE, ESRGAN, SegFormer, Pix2Pix, YOLOv8 | Six-stage pipeline with validation. |
 | **ReturnFlow AI** | Voice-first agent for e-commerce returns and refunds in Hindi, Hinglish and Marathi. | Next.js, Groq, Sarvam AI, Supabase | Built for the Paytm Build for India hackathon. |
 | **BugHunt** | AI coding mentor that detects the thinking pattern behind a bug. | Next.js, Qwen3-32B, Hindsight | Persistent agent memory per learner. |
