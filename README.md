@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/name-orbit.svg" alt="Sachin Yadav, Full-Stack Developer, Robotics and IoT, Civic Tech" width="100%"/>
+<img src="./assets/name-orbit.svg" alt="Sachin Yadav, Full-Stack Developer, Robotics and IoT, Civic Tech. Three rovers and a drone patrol around his name while LiDAR, IMU, sonar, gas sensor and LCD report over an MQTT bus." width="100%"/>
 
 <p>
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=8957E5&center=true&width=540&height=44&vCenter=true&repeat=true&lines=ships+on+real+hardware.;teaches+ESP32s+to+listen.;turns+complaints+into+priorities.;hackathon+regular." alt="ships on real hardware, teaches ESP32s to listen, turns complaints into priorities"/>
@@ -49,6 +49,8 @@ I'm a robotics nerd at heart. Most of what I build ends with a motor spinning, a
 </p>
 
 **My rig:** ESP32 · TB6612 motor driver · MPU6050 IMU · HC-SR04 ultrasonic · MQ-2 gas sensor · 16x2 LCD, all on a PVC sunboard deck.
+
+<sub>**The banner at the top is the lab in miniature (illustrative).** Three rovers and a drone share one MQTT bus. LiDAR, IMU, HC-SR04, MQ-2 and a 16x2 LCD report in, and when the gas level spikes the safety gate flips to <code>cmd blocked</code>, like it does on the real rig.</sub>
 
 ### What I explore
 
