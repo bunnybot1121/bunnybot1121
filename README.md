@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/name-orbit(1).svg" alt="Sachin Yadav, Full-Stack Developer, Robotics and IoT, Civic Tech. Three rovers and a drone patrol around his name while LiDAR, IMU, sonar, gas sensor and LCD report over an MQTT bus." width="100%"/>
+<img src="./assets/name-orbit.svg" alt="Sachin Yadav, Full-Stack Developer, Robotics and IoT, Civic Tech. Three rovers and a drone patrol around his name while LiDAR, IMU, sonar, gas sensor and LCD report over an MQTT bus." width="100%"/>
 
 <p>
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=8957E5&center=true&width=540&height=44&vCenter=true&repeat=true&lines=ships+on+real+hardware.;teaches+ESP32s+to+listen.;turns+complaints+into+priorities.;hackathon+regular." alt="ships on real hardware, teaches ESP32s to listen, turns complaints into priorities"/>
