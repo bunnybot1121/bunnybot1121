@@ -1,14 +1,20 @@
 <div align="center">
 
-<h1>Sachin Yadav</h1>
-
-<b>Full-Stack Developer</b> · Robotics &amp; IoT · Civic Tech
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d1117,45:2d1b69,100:8250df&animation=twinkling&section=header&text=Sachin%20Yadav&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Robotics%20%26%20IoT%20%C2%B7%20Civic%20Tech&descSize=16&descAlignY=56&descColor=d2c4ff" alt="Sachin Yadav, Full-Stack Developer"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1200&color=8957E5&center=true&width=540&height=44&vCenter=true&repeat=true&lines=ships+on+real+hardware.;teaches+ESP32s+to+listen.;turns+complaints+into+priorities.;hackathon+regular." alt="ships on real hardware, teaches ESP32s to listen, turns complaints into priorities"/>
 
 <a href="https://sachin-0.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sachin--0.vercel.app-111827?style=flat-square" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/sachinyadav1121"><img src="https://img.shields.io/badge/LinkedIn-sachinyadav1121-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/bunnybot1121?tab=followers"><img src="https://img.shields.io/github/followers/bunnybot1121?label=Followers&style=flat-square&logo=github&color=8250df" alt="Followers"/></a>
+
+<br/>
+
+<a href="#featured-work"><img src="https://img.shields.io/badge/Work-8250df?style=flat-square" alt="Work"/></a>
+<a href="#how-it-works"><img src="https://img.shields.io/badge/How_it_works-8250df?style=flat-square" alt="How it works"/></a>
+<a href="#skills"><img src="https://img.shields.io/badge/Skills-8250df?style=flat-square" alt="Skills"/></a>
+<a href="#milestones"><img src="https://img.shields.io/badge/Milestones-8250df?style=flat-square" alt="Milestones"/></a>
+<a href="#activity"><img src="https://img.shields.io/badge/Activity-8250df?style=flat-square" alt="Activity"/></a>
 
 </div>
 
@@ -23,8 +29,6 @@ building    BUPI · BUPI Workshop · InkTrail
 exploring   a fully offline voice stack (STT · TTS · LLM)
 open to     internships · collaborations · hackathon teams
 ```
-
-<br/>
 
 <table>
   <tr>
@@ -148,6 +152,22 @@ Priority Score = (15 + NLP Signals) × Multipliers
 
 </details>
 
+<details>
+<summary><b>SPECTRA: infrared to true color in six stages</b></summary>
+<br/>
+
+```mermaid
+flowchart LR
+    A["🛰️ Landsat 9 IR"] --> B["CLAHE<br/>normalize"]
+    B --> C["ESRGAN<br/>sharpen"]
+    C --> D["SegFormer<br/>segment"]
+    D --> E["Pix2Pix GAN<br/>colorize"]
+    E --> F["Semantic<br/>color fix"]
+    F --> G["YOLOv8<br/>validate"]
+```
+
+</details>
+
 ---
 
 ## Skills
@@ -168,31 +188,29 @@ Priority Score = (15 + NLP Signals) × Multipliers
 
 ## Milestones
 
-<table>
-  <tr>
-    <th colspan="2" align="center">2025</th>
-    <th colspan="4" align="center">2026</th>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><b>Director, Digicom</b><br/><sub>Rotaract Club<br/>May 2025 – May 2026</sub></td>
-    <td align="center" valign="top"><b>SCOE Avishkar</b><br/><sub>NagarSevak<br/>presented</sub></td>
-    <td align="center" valign="top"><b>HACKVERSE</b><br/><sub>Top 25<br/>Team TST</sub></td>
-    <td align="center" valign="top"><b>HACKHAZARDS '26</b><br/><sub>Top 100<br/>Achiever</sub></td>
-    <td align="center" valign="top"><b>ISRO BAH</b><br/><sub>SPECTRA<br/>PS-10</sub></td>
-    <td align="center" valign="top"><b>Paper published</b><br/><sub>Dark patterns<br/>audit</sub></td>
-  </tr>
-</table>
+```mermaid
+timeline
+    title Recognition and research
+    2025 : Director of Digital Communications at Rotaract (May 2025 to May 2026)
+         : NagarSevak presented at SCOE Avishkar
+    2026 : HACKVERSE Top 25 with Team TST
+         : HACKHAZARDS 26 Top 100 Achiever
+         : SPECTRA built for ISRO BAH 2026 (PS-10)
+         : Dark patterns research paper published
+```
 
 - **Published:** *Beyond the Guidelines*, a compliance audit of dark patterns in six major Indian social media platforms against CCPA 2023
 - **Co-authored:** 145-rule safety-weighted NLP priority framework (NagarSevak)
 
 ---
 
+## Activity
+
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=bunnybot1121&show_icons=true&hide_border=true&theme=transparent&title_color=e6edf3&text_color=9da7b3&icon_color=58a6ff">
-  <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=bunnybot1121&show_icons=true&hide_border=true&theme=default&title_color=1f2328&text_color=57606a&icon_color=0969da">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=bunnybot1121&show_icons=true&hide_border=true&theme=transparent&title_color=e6edf3&text_color=9da7b3&icon_color=a371f7&ring_color=a371f7">
+  <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=bunnybot1121&show_icons=true&hide_border=true&theme=default&title_color=1f2328&text_color=57606a&icon_color=8250df&ring_color=8250df">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=bunnybot1121&layout=compact&hide_border=true&theme=transparent&title_color=e6edf3&text_color=9da7b3">
@@ -206,6 +224,13 @@ Priority Score = (15 + NLP Signals) × Multipliers
   <img height="150" alt="Contribution streak" src="https://streak-stats.demolab.com?user=bunnybot1121&hide_border=true&theme=default&ring=8250df&fire=8250df&currStreakLabel=8250df">
 </picture>
 
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=bunnybot1121&bg_color=0d1117&color=a371f7&line=8250df&point=ffffff&area=true&area_color=8250df&hide_border=true&custom_title=Contribution%20activity">
+  <img alt="Contribution activity graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bunnybot1121&bg_color=ffffff&color=8250df&line=8250df&point=1f2328&area=true&area_color=8250df&hide_border=true&custom_title=Contribution%20activity">
+</picture>
+
 </div>
 
 > [!TIP]
@@ -215,9 +240,6 @@ Priority Score = (15 + NLP Signals) × Multipliers
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3500&pause=2500&color=8957E5&center=true&width=480&height=36&vCenter=true&repeat=true&lines=Thanks+for+stopping+by.;Let's+build+something+real." alt="Thanks for stopping by. Let's build something real."/>
 
-</div>username=bunnybot1121&layout=compact&hide_border=true&theme=default&title_color=1f2328&text_color=57606a">
-</picture>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:8250df,55:2d1b69,100:0d1117&section=footer&animation=twinkling" alt=""/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=2500&color=8957E5&width=600&height=44&vCenter=true&repeat=true&lines=%3E+open+to+internships%2C+collaborations+%26+hackathon+teams." alt="Open to internships, collaborations and hackathon teams" height="44"/>
-
-Reach me on [LinkedIn](https://linkedin.com/in/sachinyadav1121).
+</div>
