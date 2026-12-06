@@ -1,8 +1,6 @@
 <div align="center">
 
-<h1>Sachin Yadav</h1>
-
-<p><b>Full-Stack Developer</b> · Robotics &amp; IoT · Civic Tech</p>
+<img src="./assets/name-orbit.svg" alt="Sachin Yadav, Full-Stack Developer, Robotics and IoT, Civic Tech" width="100%"/>
 
 <p>
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=8957E5&center=true&width=540&height=44&vCenter=true&repeat=true&lines=ships+on+real+hardware.;teaches+ESP32s+to+listen.;turns+complaints+into+priorities.;hackathon+regular." alt="ships on real hardware, teaches ESP32s to listen, turns complaints into priorities"/>
@@ -11,53 +9,1131 @@
 <p>
 <a href="https://sachin-0.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sachin--0.vercel.app-111827?style=flat-square" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/sachinyadav1121"><img src="https://img.shields.io/badge/LinkedIn-sachinyadav1121-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/bunnybot1121?tab=followers"><img src="https://img.shields.io/github/followers/bunnybot1121?label=Followers&style=flat-square&logo=github&color=8250df" alt="Followers"/></a>
-</p>
-
-<p>
-<a href="#featured-work"><img src="https://img.shields.io/badge/Work-8250df?style=flat-square" alt="Work"/></a>
-<a href="#how-it-works"><img src="https://img.shields.io/badge/How_it_works-8250df?style=flat-square" alt="How it works"/></a>
-<a href="#skills"><img src="https://img.shields.io/badge/Skills-8250df?style=flat-square" alt="Skills"/></a>
-<a href="#milestones"><img src="https://img.shields.io/badge/Milestones-8250df?style=flat-square" alt="Milestones"/></a>
-<a href="#activity"><img src="https://img.shields.io/badge/Activity-8250df?style=flat-square" alt="Activity"/></a>
 </p>
 
 </div>
 
-<br/>
-
 I build software that works outside the browser: on real hardware, for real users, and at city scale.
-Computer Engineering student at SCOE, Navi Mumbai (University of Mumbai, 2028, CGPA 8.6/10).
+Computer Engineering at SCOE, Navi Mumbai (University of Mumbai, 2028, CGPA 8.6/10).
+
+> [!NOTE]
+> **Open to** internships, collaborations and hackathon teams in robotics, IoT and civic tech.
+> **Looking for:** teams where software meets hardware: embedded, robotics or applied AI.
 
 ```text
 $ now
-building    BUPI · BUPI Workshop · InkTrail
-exploring   a fully offline voice stack (STT · TTS · LLM)
-open to     internships · collaborations · hackathon teams
+building    BUPI, a local-first AI companion and robot brain
+            BUPI Workshop, a virtual robotics and IoT studio
+            InkTrail, GPS journeys turned into sketchbook pages
+exploring   hive-mind coordination across ESP32 bots
+            a fully offline voice stack (STT, TTS, LLM)
 ```
 
 <table>
   <tr>
-    <td align="center" width="25%"><h2>350–700 ms</h2><sub>voice to hardware latency<br/>BUPI, on a real rig</sub></td>
-    <td align="center" width="25%"><h2>145</h2><sub>NLP priority signals<br/>NagarSevak complaint engine</sub></td>
-    <td align="center" width="25%"><h2>50k+</h2><sub>Arduino libraries indexed<br/>~5 ms datasheet lookup</sub></td>
-    <td align="center" width="25%"><h2>6</h2><sub>stage satellite pipeline<br/>SPECTRA, Landsat 9 → RGB</sub></td>
+    <td align="center" width="25%"><h2>350–700 ms</h2><sub>voice to hardware<br/>BUPI, real ESP32 rig</sub></td>
+    <td align="center" width="25%"><h2>145</h2><sub>NLP priority signals<br/>NagarSevak engine</sub></td>
+    <td align="center" width="25%"><h2>50k+</h2><sub>Arduino libraries indexed<br/>~5 ms lookup</sub></td>
+    <td align="center" width="25%"><h2>6</h2><sub>stage satellite pipeline<br/>SPECTRA, Landsat 9</sub></td>
   </tr>
 </table>
 
 ---
 
-## Featured work
+## Robotics corner
+
+I'm a robotics nerd at heart. Most of what I build ends with a motor spinning, a sensor reading, or a command being *refused* because it wasn't safe.
+
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=900&color=8957E5&center=true&width=460&height=34&vCenter=true&repeat=true&lines=%3E+booting+rig...;%3E+esp32%3A+online;%3E+mqtt%3A+connected;%3E+gas+sensor%3A+nominal;%3E+safety+gate%3A+armed;%3E+awaiting+voice+command_" alt="Boot log: rig online, MQTT connected, safety gate armed"/>
+</p>
+
+**My rig:** ESP32 · TB6612 motor driver · MPU6050 IMU · HC-SR04 ultrasonic · MQ-2 gas sensor · 16x2 LCD, all on a PVC sunboard deck.
+
+### What I explore
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#8250df','primaryTextColor':'#ffffff','primaryBorderColor':'#6639ba','lineColor':'#8b949e','secondaryColor':'#a371f7','tertiaryColor':'#ffffff'}}}%%
+mindmap
+  root((Chintu))
+    Robotics
+      ESP32 rigs
+      Sensors and IMU
+      Safety gates
+    AI and agents
+      Local LLMs
+      Voice agents
+      CrewAI swarms
+    Civic tech
+      NagarSevak
+      Dark patterns research
+    Creative dev
+      UIVault
+      InkTrail
+```
+
+<details>
+<summary><b>🤖 Meet the test rig</b> (interactive 3D model, drag to rotate)</summary>
+<br/>
+
+*A simplified model: two drive wheels, front caster, ESP32 deck, ultrasonic eyes and antenna.*
+
+```stl
+solid rig
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex -60.00 -40.00 8.00
+      vertex -60.00 -40.00 16.00
+      vertex -60.00 40.00 16.00
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex -60.00 -40.00 8.00
+      vertex -60.00 40.00 16.00
+      vertex -60.00 40.00 8.00
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex 60.00 -40.00 8.00
+      vertex 60.00 40.00 8.00
+      vertex 60.00 40.00 16.00
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex 60.00 -40.00 8.00
+      vertex 60.00 40.00 16.00
+      vertex 60.00 -40.00 16.00
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex -60.00 -40.00 8.00
+      vertex 60.00 -40.00 8.00
+      vertex 60.00 -40.00 16.00
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex -60.00 -40.00 8.00
+      vertex 60.00 -40.00 16.00
+      vertex -60.00 -40.00 16.00
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex -60.00 40.00 8.00
+      vertex -60.00 40.00 16.00
+      vertex 60.00 40.00 16.00
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex -60.00 40.00 8.00
+      vertex 60.00 40.00 16.00
+      vertex 60.00 40.00 8.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex -60.00 -40.00 8.00
+      vertex -60.00 40.00 8.00
+      vertex 60.00 40.00 8.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex -60.00 -40.00 8.00
+      vertex 60.00 40.00 8.00
+      vertex 60.00 -40.00 8.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex -60.00 -40.00 16.00
+      vertex 60.00 -40.00 16.00
+      vertex 60.00 40.00 16.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex -60.00 -40.00 16.00
+      vertex 60.00 40.00 16.00
+      vertex -60.00 40.00 16.00
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex -30.00 -18.00 16.00
+      vertex -30.00 -18.00 20.00
+      vertex -30.00 18.00 20.00
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex -30.00 -18.00 16.00
+      vertex -30.00 18.00 20.00
+      vertex -30.00 18.00 16.00
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex 20.00 -18.00 16.00
+      vertex 20.00 18.00 16.00
+      vertex 20.00 18.00 20.00
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex 20.00 -18.00 16.00
+      vertex 20.00 18.00 20.00
+      vertex 20.00 -18.00 20.00
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex -30.00 -18.00 16.00
+      vertex 20.00 -18.00 16.00
+      vertex 20.00 -18.00 20.00
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex -30.00 -18.00 16.00
+      vertex 20.00 -18.00 20.00
+      vertex -30.00 -18.00 20.00
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex -30.00 18.00 16.00
+      vertex -30.00 18.00 20.00
+      vertex 20.00 18.00 20.00
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex -30.00 18.00 16.00
+      vertex 20.00 18.00 20.00
+      vertex 20.00 18.00 16.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex -30.00 -18.00 16.00
+      vertex -30.00 18.00 16.00
+      vertex 20.00 18.00 16.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex -30.00 -18.00 16.00
+      vertex 20.00 18.00 16.00
+      vertex 20.00 -18.00 16.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex -30.00 -18.00 20.00
+      vertex 20.00 -18.00 20.00
+      vertex 20.00 18.00 20.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex -30.00 -18.00 20.00
+      vertex 20.00 18.00 20.00
+      vertex -30.00 18.00 20.00
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex 60.00 -26.00 12.00
+      vertex 60.00 -26.00 28.00
+      vertex 60.00 -10.00 28.00
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex 60.00 -26.00 12.00
+      vertex 60.00 -10.00 28.00
+      vertex 60.00 -10.00 12.00
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex 70.00 -26.00 12.00
+      vertex 70.00 -10.00 12.00
+      vertex 70.00 -10.00 28.00
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex 70.00 -26.00 12.00
+      vertex 70.00 -10.00 28.00
+      vertex 70.00 -26.00 28.00
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex 60.00 -26.00 12.00
+      vertex 70.00 -26.00 12.00
+      vertex 70.00 -26.00 28.00
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex 60.00 -26.00 12.00
+      vertex 70.00 -26.00 28.00
+      vertex 60.00 -26.00 28.00
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex 60.00 -10.00 12.00
+      vertex 60.00 -10.00 28.00
+      vertex 70.00 -10.00 28.00
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex 60.00 -10.00 12.00
+      vertex 70.00 -10.00 28.00
+      vertex 70.00 -10.00 12.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex 60.00 -26.00 12.00
+      vertex 60.00 -10.00 12.00
+      vertex 70.00 -10.00 12.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex 60.00 -26.00 12.00
+      vertex 70.00 -10.00 12.00
+      vertex 70.00 -26.00 12.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex 60.00 -26.00 28.00
+      vertex 70.00 -26.00 28.00
+      vertex 70.00 -10.00 28.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex 60.00 -26.00 28.00
+      vertex 70.00 -10.00 28.00
+      vertex 60.00 -10.00 28.00
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex 60.00 10.00 12.00
+      vertex 60.00 10.00 28.00
+      vertex 60.00 26.00 28.00
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex 60.00 10.00 12.00
+      vertex 60.00 26.00 28.00
+      vertex 60.00 26.00 12.00
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex 70.00 10.00 12.00
+      vertex 70.00 26.00 12.00
+      vertex 70.00 26.00 28.00
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex 70.00 10.00 12.00
+      vertex 70.00 26.00 28.00
+      vertex 70.00 10.00 28.00
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex 60.00 10.00 12.00
+      vertex 70.00 10.00 12.00
+      vertex 70.00 10.00 28.00
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex 60.00 10.00 12.00
+      vertex 70.00 10.00 28.00
+      vertex 60.00 10.00 28.00
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex 60.00 26.00 12.00
+      vertex 60.00 26.00 28.00
+      vertex 70.00 26.00 28.00
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex 60.00 26.00 12.00
+      vertex 70.00 26.00 28.00
+      vertex 70.00 26.00 12.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex 60.00 10.00 12.00
+      vertex 60.00 26.00 12.00
+      vertex 70.00 26.00 12.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex 60.00 10.00 12.00
+      vertex 70.00 26.00 12.00
+      vertex 70.00 10.00 12.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex 60.00 10.00 28.00
+      vertex 70.00 10.00 28.00
+      vertex 70.00 26.00 28.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex 60.00 10.00 28.00
+      vertex 70.00 26.00 28.00
+      vertex 60.00 26.00 28.00
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex -50.00 -2.00 16.00
+      vertex -50.00 -2.00 50.00
+      vertex -50.00 2.00 50.00
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex -50.00 -2.00 16.00
+      vertex -50.00 2.00 50.00
+      vertex -50.00 2.00 16.00
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex -46.00 -2.00 16.00
+      vertex -46.00 2.00 16.00
+      vertex -46.00 2.00 50.00
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex -46.00 -2.00 16.00
+      vertex -46.00 2.00 50.00
+      vertex -46.00 -2.00 50.00
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex -50.00 -2.00 16.00
+      vertex -46.00 -2.00 16.00
+      vertex -46.00 -2.00 50.00
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex -50.00 -2.00 16.00
+      vertex -46.00 -2.00 50.00
+      vertex -50.00 -2.00 50.00
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex -50.00 2.00 16.00
+      vertex -50.00 2.00 50.00
+      vertex -46.00 2.00 50.00
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex -50.00 2.00 16.00
+      vertex -46.00 2.00 50.00
+      vertex -46.00 2.00 16.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex -50.00 -2.00 16.00
+      vertex -50.00 2.00 16.00
+      vertex -46.00 2.00 16.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex -50.00 -2.00 16.00
+      vertex -46.00 2.00 16.00
+      vertex -46.00 -2.00 16.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex -50.00 -2.00 50.00
+      vertex -46.00 -2.00 50.00
+      vertex -46.00 2.00 50.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex -50.00 -2.00 50.00
+      vertex -46.00 2.00 50.00
+      vertex -50.00 2.00 50.00
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex -52.00 -4.00 50.00
+      vertex -52.00 -4.00 56.00
+      vertex -52.00 4.00 56.00
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex -52.00 -4.00 50.00
+      vertex -52.00 4.00 56.00
+      vertex -52.00 4.00 50.00
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex -44.00 -4.00 50.00
+      vertex -44.00 4.00 50.00
+      vertex -44.00 4.00 56.00
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex -44.00 -4.00 50.00
+      vertex -44.00 4.00 56.00
+      vertex -44.00 -4.00 56.00
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex -52.00 -4.00 50.00
+      vertex -44.00 -4.00 50.00
+      vertex -44.00 -4.00 56.00
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex -52.00 -4.00 50.00
+      vertex -44.00 -4.00 56.00
+      vertex -52.00 -4.00 56.00
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex -52.00 4.00 50.00
+      vertex -52.00 4.00 56.00
+      vertex -44.00 4.00 56.00
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex -52.00 4.00 50.00
+      vertex -44.00 4.00 56.00
+      vertex -44.00 4.00 50.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex -52.00 -4.00 50.00
+      vertex -52.00 4.00 50.00
+      vertex -44.00 4.00 50.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex -52.00 -4.00 50.00
+      vertex -44.00 4.00 50.00
+      vertex -44.00 -4.00 50.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex -52.00 -4.00 56.00
+      vertex -44.00 -4.00 56.00
+      vertex -44.00 4.00 56.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex -52.00 -4.00 56.00
+      vertex -44.00 4.00 56.00
+      vertex -52.00 4.00 56.00
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex 48.00 -4.00 0.00
+      vertex 48.00 -4.00 8.00
+      vertex 48.00 4.00 8.00
+    endloop
+  endfacet
+  facet normal -1.0000 0.0000 0.0000
+    outer loop
+      vertex 48.00 -4.00 0.00
+      vertex 48.00 4.00 8.00
+      vertex 48.00 4.00 0.00
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex 56.00 -4.00 0.00
+      vertex 56.00 4.00 0.00
+      vertex 56.00 4.00 8.00
+    endloop
+  endfacet
+  facet normal 1.0000 0.0000 0.0000
+    outer loop
+      vertex 56.00 -4.00 0.00
+      vertex 56.00 4.00 8.00
+      vertex 56.00 -4.00 8.00
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex 48.00 -4.00 0.00
+      vertex 56.00 -4.00 0.00
+      vertex 56.00 -4.00 8.00
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 0.0000
+    outer loop
+      vertex 48.00 -4.00 0.00
+      vertex 56.00 -4.00 8.00
+      vertex 48.00 -4.00 8.00
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex 48.00 4.00 0.00
+      vertex 48.00 4.00 8.00
+      vertex 56.00 4.00 8.00
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 0.0000
+    outer loop
+      vertex 48.00 4.00 0.00
+      vertex 56.00 4.00 8.00
+      vertex 56.00 4.00 0.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex 48.00 -4.00 0.00
+      vertex 48.00 4.00 0.00
+      vertex 56.00 4.00 0.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 -1.0000
+    outer loop
+      vertex 48.00 -4.00 0.00
+      vertex 56.00 4.00 0.00
+      vertex 56.00 -4.00 0.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex 48.00 -4.00 8.00
+      vertex 56.00 -4.00 8.00
+      vertex 56.00 4.00 8.00
+    endloop
+  endfacet
+  facet normal 0.0000 0.0000 1.0000
+    outer loop
+      vertex 48.00 -4.00 8.00
+      vertex 56.00 4.00 8.00
+      vertex 48.00 4.00 8.00
+    endloop
+  endfacet
+  facet normal 0.9239 -0.0000 0.3827
+    outer loop
+      vertex -8.00 -52.00 22.00
+      vertex -14.44 -42.00 37.56
+      vertex -14.44 -52.00 37.56
+    endloop
+  endfacet
+  facet normal 0.9239 -0.0000 0.3827
+    outer loop
+      vertex -8.00 -52.00 22.00
+      vertex -8.00 -42.00 22.00
+      vertex -14.44 -42.00 37.56
+    endloop
+  endfacet
+  facet normal -0.0000 -1.0000 -0.0000
+    outer loop
+      vertex -30.00 -52.00 22.00
+      vertex -8.00 -52.00 22.00
+      vertex -14.44 -52.00 37.56
+    endloop
+  endfacet
+  facet normal -0.0000 1.0000 -0.0000
+    outer loop
+      vertex -30.00 -42.00 22.00
+      vertex -14.44 -42.00 37.56
+      vertex -8.00 -42.00 22.00
+    endloop
+  endfacet
+  facet normal 0.3827 -0.0000 0.9239
+    outer loop
+      vertex -14.44 -52.00 37.56
+      vertex -30.00 -42.00 44.00
+      vertex -30.00 -52.00 44.00
+    endloop
+  endfacet
+  facet normal 0.3827 -0.0000 0.9239
+    outer loop
+      vertex -14.44 -52.00 37.56
+      vertex -14.44 -42.00 37.56
+      vertex -30.00 -42.00 44.00
+    endloop
+  endfacet
+  facet normal -0.0000 -1.0000 -0.0000
+    outer loop
+      vertex -30.00 -52.00 22.00
+      vertex -14.44 -52.00 37.56
+      vertex -30.00 -52.00 44.00
+    endloop
+  endfacet
+  facet normal -0.0000 1.0000 -0.0000
+    outer loop
+      vertex -30.00 -42.00 22.00
+      vertex -30.00 -42.00 44.00
+      vertex -14.44 -42.00 37.56
+    endloop
+  endfacet
+  facet normal -0.3827 -0.0000 0.9239
+    outer loop
+      vertex -30.00 -52.00 44.00
+      vertex -45.56 -42.00 37.56
+      vertex -45.56 -52.00 37.56
+    endloop
+  endfacet
+  facet normal -0.3827 -0.0000 0.9239
+    outer loop
+      vertex -30.00 -52.00 44.00
+      vertex -30.00 -42.00 44.00
+      vertex -45.56 -42.00 37.56
+    endloop
+  endfacet
+  facet normal -0.0000 -1.0000 0.0000
+    outer loop
+      vertex -30.00 -52.00 22.00
+      vertex -30.00 -52.00 44.00
+      vertex -45.56 -52.00 37.56
+    endloop
+  endfacet
+  facet normal -0.0000 1.0000 -0.0000
+    outer loop
+      vertex -30.00 -42.00 22.00
+      vertex -45.56 -42.00 37.56
+      vertex -30.00 -42.00 44.00
+    endloop
+  endfacet
+  facet normal -0.9239 -0.0000 0.3827
+    outer loop
+      vertex -45.56 -52.00 37.56
+      vertex -52.00 -42.00 22.00
+      vertex -52.00 -52.00 22.00
+    endloop
+  endfacet
+  facet normal -0.9239 -0.0000 0.3827
+    outer loop
+      vertex -45.56 -52.00 37.56
+      vertex -45.56 -42.00 37.56
+      vertex -52.00 -42.00 22.00
+    endloop
+  endfacet
+  facet normal -0.0000 -1.0000 -0.0000
+    outer loop
+      vertex -30.00 -52.00 22.00
+      vertex -45.56 -52.00 37.56
+      vertex -52.00 -52.00 22.00
+    endloop
+  endfacet
+  facet normal -0.0000 1.0000 -0.0000
+    outer loop
+      vertex -30.00 -42.00 22.00
+      vertex -52.00 -42.00 22.00
+      vertex -45.56 -42.00 37.56
+    endloop
+  endfacet
+  facet normal -0.9239 -0.0000 -0.3827
+    outer loop
+      vertex -52.00 -52.00 22.00
+      vertex -45.56 -42.00 6.44
+      vertex -45.56 -52.00 6.44
+    endloop
+  endfacet
+  facet normal -0.9239 0.0000 -0.3827
+    outer loop
+      vertex -52.00 -52.00 22.00
+      vertex -52.00 -42.00 22.00
+      vertex -45.56 -42.00 6.44
+    endloop
+  endfacet
+  facet normal -0.0000 -1.0000 -0.0000
+    outer loop
+      vertex -30.00 -52.00 22.00
+      vertex -52.00 -52.00 22.00
+      vertex -45.56 -52.00 6.44
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 -0.0000
+    outer loop
+      vertex -30.00 -42.00 22.00
+      vertex -45.56 -42.00 6.44
+      vertex -52.00 -42.00 22.00
+    endloop
+  endfacet
+  facet normal -0.3827 -0.0000 -0.9239
+    outer loop
+      vertex -45.56 -52.00 6.44
+      vertex -30.00 -42.00 0.00
+      vertex -30.00 -52.00 0.00
+    endloop
+  endfacet
+  facet normal -0.3827 0.0000 -0.9239
+    outer loop
+      vertex -45.56 -52.00 6.44
+      vertex -45.56 -42.00 6.44
+      vertex -30.00 -42.00 0.00
+    endloop
+  endfacet
+  facet normal -0.0000 -1.0000 -0.0000
+    outer loop
+      vertex -30.00 -52.00 22.00
+      vertex -45.56 -52.00 6.44
+      vertex -30.00 -52.00 0.00
+    endloop
+  endfacet
+  facet normal -0.0000 1.0000 -0.0000
+    outer loop
+      vertex -30.00 -42.00 22.00
+      vertex -30.00 -42.00 0.00
+      vertex -45.56 -42.00 6.44
+    endloop
+  endfacet
+  facet normal 0.3827 -0.0000 -0.9239
+    outer loop
+      vertex -30.00 -52.00 0.00
+      vertex -14.44 -42.00 6.44
+      vertex -14.44 -52.00 6.44
+    endloop
+  endfacet
+  facet normal 0.3827 -0.0000 -0.9239
+    outer loop
+      vertex -30.00 -52.00 0.00
+      vertex -30.00 -42.00 0.00
+      vertex -14.44 -42.00 6.44
+    endloop
+  endfacet
+  facet normal -0.0000 -1.0000 -0.0000
+    outer loop
+      vertex -30.00 -52.00 22.00
+      vertex -30.00 -52.00 0.00
+      vertex -14.44 -52.00 6.44
+    endloop
+  endfacet
+  facet normal -0.0000 1.0000 0.0000
+    outer loop
+      vertex -30.00 -42.00 22.00
+      vertex -14.44 -42.00 6.44
+      vertex -30.00 -42.00 0.00
+    endloop
+  endfacet
+  facet normal 0.9239 -0.0000 -0.3827
+    outer loop
+      vertex -14.44 -52.00 6.44
+      vertex -8.00 -42.00 22.00
+      vertex -8.00 -52.00 22.00
+    endloop
+  endfacet
+  facet normal 0.9239 -0.0000 -0.3827
+    outer loop
+      vertex -14.44 -52.00 6.44
+      vertex -14.44 -42.00 6.44
+      vertex -8.00 -42.00 22.00
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 -0.0000
+    outer loop
+      vertex -30.00 -52.00 22.00
+      vertex -14.44 -52.00 6.44
+      vertex -8.00 -52.00 22.00
+    endloop
+  endfacet
+  facet normal -0.0000 1.0000 -0.0000
+    outer loop
+      vertex -30.00 -42.00 22.00
+      vertex -8.00 -42.00 22.00
+      vertex -14.44 -42.00 6.44
+    endloop
+  endfacet
+  facet normal 0.9239 -0.0000 0.3827
+    outer loop
+      vertex -8.00 42.00 22.00
+      vertex -14.44 52.00 37.56
+      vertex -14.44 42.00 37.56
+    endloop
+  endfacet
+  facet normal 0.9239 -0.0000 0.3827
+    outer loop
+      vertex -8.00 42.00 22.00
+      vertex -8.00 52.00 22.00
+      vertex -14.44 52.00 37.56
+    endloop
+  endfacet
+  facet normal -0.0000 -1.0000 -0.0000
+    outer loop
+      vertex -30.00 42.00 22.00
+      vertex -8.00 42.00 22.00
+      vertex -14.44 42.00 37.56
+    endloop
+  endfacet
+  facet normal -0.0000 1.0000 -0.0000
+    outer loop
+      vertex -30.00 52.00 22.00
+      vertex -14.44 52.00 37.56
+      vertex -8.00 52.00 22.00
+    endloop
+  endfacet
+  facet normal 0.3827 -0.0000 0.9239
+    outer loop
+      vertex -14.44 42.00 37.56
+      vertex -30.00 52.00 44.00
+      vertex -30.00 42.00 44.00
+    endloop
+  endfacet
+  facet normal 0.3827 -0.0000 0.9239
+    outer loop
+      vertex -14.44 42.00 37.56
+      vertex -14.44 52.00 37.56
+      vertex -30.00 52.00 44.00
+    endloop
+  endfacet
+  facet normal -0.0000 -1.0000 -0.0000
+    outer loop
+      vertex -30.00 42.00 22.00
+      vertex -14.44 42.00 37.56
+      vertex -30.00 42.00 44.00
+    endloop
+  endfacet
+  facet normal -0.0000 1.0000 -0.0000
+    outer loop
+      vertex -30.00 52.00 22.00
+      vertex -30.00 52.00 44.00
+      vertex -14.44 52.00 37.56
+    endloop
+  endfacet
+  facet normal -0.3827 -0.0000 0.9239
+    outer loop
+      vertex -30.00 42.00 44.00
+      vertex -45.56 52.00 37.56
+      vertex -45.56 42.00 37.56
+    endloop
+  endfacet
+  facet normal -0.3827 -0.0000 0.9239
+    outer loop
+      vertex -30.00 42.00 44.00
+      vertex -30.00 52.00 44.00
+      vertex -45.56 52.00 37.56
+    endloop
+  endfacet
+  facet normal -0.0000 -1.0000 0.0000
+    outer loop
+      vertex -30.00 42.00 22.00
+      vertex -30.00 42.00 44.00
+      vertex -45.56 42.00 37.56
+    endloop
+  endfacet
+  facet normal -0.0000 1.0000 -0.0000
+    outer loop
+      vertex -30.00 52.00 22.00
+      vertex -45.56 52.00 37.56
+      vertex -30.00 52.00 44.00
+    endloop
+  endfacet
+  facet normal -0.9239 -0.0000 0.3827
+    outer loop
+      vertex -45.56 42.00 37.56
+      vertex -52.00 52.00 22.00
+      vertex -52.00 42.00 22.00
+    endloop
+  endfacet
+  facet normal -0.9239 -0.0000 0.3827
+    outer loop
+      vertex -45.56 42.00 37.56
+      vertex -45.56 52.00 37.56
+      vertex -52.00 52.00 22.00
+    endloop
+  endfacet
+  facet normal -0.0000 -1.0000 -0.0000
+    outer loop
+      vertex -30.00 42.00 22.00
+      vertex -45.56 42.00 37.56
+      vertex -52.00 42.00 22.00
+    endloop
+  endfacet
+  facet normal -0.0000 1.0000 -0.0000
+    outer loop
+      vertex -30.00 52.00 22.00
+      vertex -52.00 52.00 22.00
+      vertex -45.56 52.00 37.56
+    endloop
+  endfacet
+  facet normal -0.9239 -0.0000 -0.3827
+    outer loop
+      vertex -52.00 42.00 22.00
+      vertex -45.56 52.00 6.44
+      vertex -45.56 42.00 6.44
+    endloop
+  endfacet
+  facet normal -0.9239 0.0000 -0.3827
+    outer loop
+      vertex -52.00 42.00 22.00
+      vertex -52.00 52.00 22.00
+      vertex -45.56 52.00 6.44
+    endloop
+  endfacet
+  facet normal -0.0000 -1.0000 -0.0000
+    outer loop
+      vertex -30.00 42.00 22.00
+      vertex -52.00 42.00 22.00
+      vertex -45.56 42.00 6.44
+    endloop
+  endfacet
+  facet normal 0.0000 1.0000 -0.0000
+    outer loop
+      vertex -30.00 52.00 22.00
+      vertex -45.56 52.00 6.44
+      vertex -52.00 52.00 22.00
+    endloop
+  endfacet
+  facet normal -0.3827 -0.0000 -0.9239
+    outer loop
+      vertex -45.56 42.00 6.44
+      vertex -30.00 52.00 0.00
+      vertex -30.00 42.00 0.00
+    endloop
+  endfacet
+  facet normal -0.3827 0.0000 -0.9239
+    outer loop
+      vertex -45.56 42.00 6.44
+      vertex -45.56 52.00 6.44
+      vertex -30.00 52.00 0.00
+    endloop
+  endfacet
+  facet normal -0.0000 -1.0000 -0.0000
+    outer loop
+      vertex -30.00 42.00 22.00
+      vertex -45.56 42.00 6.44
+      vertex -30.00 42.00 0.00
+    endloop
+  endfacet
+  facet normal -0.0000 1.0000 -0.0000
+    outer loop
+      vertex -30.00 52.00 22.00
+      vertex -30.00 52.00 0.00
+      vertex -45.56 52.00 6.44
+    endloop
+  endfacet
+  facet normal 0.3827 -0.0000 -0.9239
+    outer loop
+      vertex -30.00 42.00 0.00
+      vertex -14.44 52.00 6.44
+      vertex -14.44 42.00 6.44
+    endloop
+  endfacet
+  facet normal 0.3827 -0.0000 -0.9239
+    outer loop
+      vertex -30.00 42.00 0.00
+      vertex -30.00 52.00 0.00
+      vertex -14.44 52.00 6.44
+    endloop
+  endfacet
+  facet normal -0.0000 -1.0000 -0.0000
+    outer loop
+      vertex -30.00 42.00 22.00
+      vertex -30.00 42.00 0.00
+      vertex -14.44 42.00 6.44
+    endloop
+  endfacet
+  facet normal -0.0000 1.0000 0.0000
+    outer loop
+      vertex -30.00 52.00 22.00
+      vertex -14.44 52.00 6.44
+      vertex -30.00 52.00 0.00
+    endloop
+  endfacet
+  facet normal 0.9239 -0.0000 -0.3827
+    outer loop
+      vertex -14.44 42.00 6.44
+      vertex -8.00 52.00 22.00
+      vertex -8.00 42.00 22.00
+    endloop
+  endfacet
+  facet normal 0.9239 -0.0000 -0.3827
+    outer loop
+      vertex -14.44 42.00 6.44
+      vertex -14.44 52.00 6.44
+      vertex -8.00 52.00 22.00
+    endloop
+  endfacet
+  facet normal 0.0000 -1.0000 -0.0000
+    outer loop
+      vertex -30.00 42.00 22.00
+      vertex -14.44 42.00 6.44
+      vertex -8.00 42.00 22.00
+    endloop
+  endfacet
+  facet normal -0.0000 1.0000 -0.0000
+    outer loop
+      vertex -30.00 52.00 22.00
+      vertex -8.00 52.00 22.00
+      vertex -14.44 52.00 6.44
+    endloop
+  endfacet
+endsolid rig
+```
+
+</details>
+
+---
+
+## Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### BUPI
-AI companion and local-first robot/IoT orchestrator. It tracks emotional state across sessions and uses it to drive behavior, not just tone.
+AI companion and robot orchestrator that runs locally. It remembers emotional state across sessions and lets it change system behavior.
 
-- Safety validator blocks motor commands on unsafe sensor readings
-- Runs locally on a laptop GPU, no cloud needed for the robotics path
+- **Proof:** voice to hardware in ~350–700 ms on a real rig
+- **Safety:** the validator has blocked a real motor command on a gas-sensor spike
 
 `Python` `Electron` `Ollama` `CrewAI` `MQTT` `ESP32`
 
@@ -65,10 +1141,10 @@ AI companion and local-first robot/IoT orchestrator. It tracks emotional state a
 <td width="50%" valign="top">
 
 ### NagarSevak
-AI municipal complaint platform for NMMC with citizen, admin and field-worker portals. [Citizen portal →](https://citizenz.vercel.app)
+Complaint platform for NMMC that ranks civic issues by urgency, with citizen, admin and field-worker portals. [Open citizen portal →](https://citizenz.vercel.app)
 
-- 145-signal safety-weighted priority engine
-- Co-authored research paper, presented at SCOE Avishkar 2025
+- **Proof:** 145-signal safety-weighted priority engine
+- **Paper:** co-authored; presented at SCOE Avishkar 2025
 
 `NLP` `React` `Vercel`
 
@@ -77,56 +1153,37 @@ AI municipal complaint platform for NMMC with citizen, admin and field-worker po
 <tr>
 <td width="50%" valign="top">
 
-### SPECTRA
-Infrared-to-RGB colorization of Landsat 9 satellite imagery for ISRO BAH 2026 (PS-10).
-
-- Six-stage pipeline with a YOLOv8 validation step
-
-`CLAHE` `ESRGAN` `SegFormer` `Pix2Pix` `YOLOv8`
-
-</td>
-<td width="50%" valign="top">
-
 ### ReturnFlow AI
-Voice-first agent for e-commerce returns and refunds in Hindi, Hinglish and Marathi. Built for the Paytm Build for India hackathon.
+Voice-first agent for e-commerce returns and refunds in Hindi, Hinglish and Marathi.
 
-- Policy engine, COD-aware flow, UPI refunds, audit ledger
+- **Context:** Paytm Build for India hackathon prototype
+- **Covers:** COD-aware policy engine, UPI refunds, audit ledger
 
 `Next.js` `Groq` `Sarvam AI` `Supabase`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### BugHunt
-AI coding mentor that detects the thinking pattern behind a bug, with persistent memory per learner.
+### SPECTRA
+Infrared-to-RGB colorization of Landsat 9 imagery for ISRO BAH 2026 (PS-10).
 
-`Next.js` `Qwen3-32B` `Hindsight`
+- **Design:** six-stage pipeline with a YOLOv8 validation step
+- **Output:** formal technical proposal and pipeline architecture
 
-</td>
-<td width="50%" valign="top">
-
-### EcoTrack
-Carbon footprint tracker with zero manual entry, using an OCR + GPS pipeline.
-
-`React` `Node` `Prisma` `PostgreSQL`
+`CLAHE` `ESRGAN` `SegFormer` `Pix2Pix` `YOLOv8`
 
 </td>
 </tr>
 </table>
 
-More: [UIVault](https://uivault1121.vercel.app) (41+ UI styles with one-click CSS copy) · BUPI Workshop (virtual robotics &amp; IoT studio) · InkTrail (GPS journeys to illustrated memory pages) · DisasterMap · PLUTO
+**Also built:** [UIVault](https://uivault1121.vercel.app) (41+ UI styles, one-click CSS) · BugHunt (AI coding mentor) · EcoTrack (OCR + GPS carbon tracker) · DisasterMap · PLUTO
 
 ---
 
-## How it works
-
-<details open>
-<summary><b>BUPI: from voice command to hardware, with a safety gate</b></summary>
-<br/>
+## How BUPI works
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#8250df','primaryTextColor':'#ffffff','primaryBorderColor':'#6639ba','lineColor':'#8b949e','tertiaryColor':'#ffffff'}}}%%
 flowchart LR
     V["🎙️ Voice"] --> S["Speech-to-text"]
     S --> R{"Router"}
@@ -138,13 +1195,12 @@ flowchart LR
     G -.->|unsafe| X["Command blocked"]
 ```
 
-</details>
-
 <details>
-<summary><b>NagarSevak: from complaint to prioritized work order</b></summary>
+<summary><b>NagarSevak and SPECTRA pipelines</b></summary>
 <br/>
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#8250df','primaryTextColor':'#ffffff','primaryBorderColor':'#6639ba','lineColor':'#8b949e','tertiaryColor':'#ffffff'}}}%%
 flowchart LR
     A["📱 Citizen complaint"] --> B["NLP engine<br/>145 signals"]
     B --> C["Priority score"]
@@ -152,99 +1208,80 @@ flowchart LR
     D --> E["👷 Field worker portal"]
 ```
 
-```text
-Priority Score = (15 + NLP Signals) × Multipliers
-```
-
-</details>
-
-<details>
-<summary><b>SPECTRA: infrared to true color in six stages</b></summary>
-<br/>
+`Priority Score = (15 + NLP Signals) × Multipliers`
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#8250df','primaryTextColor':'#ffffff','primaryBorderColor':'#6639ba','lineColor':'#8b949e','tertiaryColor':'#ffffff'}}}%%
 flowchart LR
-    A["🛰️ Landsat 9 IR"] --> B["CLAHE<br/>normalize"]
-    B --> C["ESRGAN<br/>sharpen"]
-    C --> D["SegFormer<br/>segment"]
-    D --> E["Pix2Pix GAN<br/>colorize"]
-    E --> F["Semantic<br/>color fix"]
-    F --> G["YOLOv8<br/>validate"]
+    A["🛰️ Landsat 9 IR"] --> B["CLAHE"]
+    B --> C["ESRGAN"]
+    C --> D["SegFormer"]
+    D --> E["Pix2Pix GAN"]
+    E --> F["Color correction"]
+    F --> G["YOLOv8 validation"]
 ```
 
 </details>
 
 ---
 
-## Skills
+## How I build
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Principles
+- **Safety is a feature.** Every motor command passes a validator before it reaches hardware.
+- **Local-first.** Models, memory and routing run on my own GPU, with cloud only as fallback.
+- **Prove it on hardware.** Latency and safety blocks are measured on a real rig, not mocked.
+
+</td>
+<td width="50%" valign="top">
+
+### Ask me about
+- Why my robot refuses some commands
+- Routing LLM calls on a 6 GB GPU
+- Ranking civic complaints with 145 signals
+- Auditing dark patterns in Indian apps
+
+</td>
+</tr>
+</table>
+
+---
+
+## Stack
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,js,ts,react,nextjs,nodejs,fastapi,postgres,supabase,arduino&perline=10&theme=dark">
   <img alt="Python, JavaScript, TypeScript, React, Next.js, Node.js, FastAPI, PostgreSQL, Supabase, Arduino" src="https://skillicons.dev/icons?i=py,js,ts,react,nextjs,nodejs,fastapi,postgres,supabase,arduino&perline=10&theme=light">
 </picture>
 
-| | |
-|---|---|
-| **Languages** | Python, JavaScript, TypeScript, SQL |
-| **AI / ML** | Ollama, CrewAI, Groq, OpenCV, ChromaDB, Whisper STT |
-| **Web** | React, Next.js, Node.js, FastAPI, Supabase, PostgreSQL |
-| **Hardware / IoT** | ESP32, Arduino, MQTT, sensor and motor integration |
+**Also:** SQL · Ollama · CrewAI · Groq · OpenCV · ChromaDB · Whisper · ESP32 · MQTT
 
 ---
 
-## Milestones
-
-```mermaid
-timeline
-    title Recognition and research
-    2025 : Director of Digital Communications at Rotaract (May 2025 to May 2026)
-         : NagarSevak presented at SCOE Avishkar
-    2026 : HACKVERSE Top 25 with Team TST
-         : HACKHAZARDS 26 Top 100 Achiever
-         : SPECTRA built for ISRO BAH 2026 (PS-10)
-         : Dark patterns research paper published
-```
+## Research and recognition
 
 - **Published:** *Beyond the Guidelines*, a compliance audit of dark patterns in six major Indian social media platforms against CCPA 2023
 - **Co-authored:** 145-rule safety-weighted NLP priority framework (NagarSevak)
+- **Top 25:** HACKVERSE 2026 (Team TST)
+- **Top 100:** HACKHAZARDS '26
+- **Presented:** SCOE Avishkar 2025
+- **Hackathon builds:** ReturnFlow AI (Paytm Build for India), BugHunt (Hindsight by Vectorize), DisasterMap (Build for Chaos), EcoTrack
+- **Led:** Digital Communications as Director, Rotaract Club of Saraswati College (May 2025 – May 2026)
 
 ---
 
-## Activity
+```text
+  [•‿•]   thanks for stopping by.
+ /|___|\  let's build something that moves.
+  d   b
+```
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=bunnybot1121&show_icons=true&hide_border=true&theme=transparent&title_color=e6edf3&text_color=9da7b3&icon_color=a371f7&ring_color=a371f7">
-  <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=bunnybot1121&show_icons=true&hide_border=true&theme=default&title_color=1f2328&text_color=57606a&icon_color=8250df&ring_color=8250df">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=bunnybot1121&layout=compact&hide_border=true&theme=transparent&title_color=e6edf3&text_color=9da7b3">
-  <img height="150" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bunnybot1121&layout=compact&hide_border=true&theme=default&title_color=1f2328&text_color=57606a">
-</picture>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=bunnybot1121&hide_border=true&theme=transparent&ring=a371f7&fire=a371f7&currStreakLabel=a371f7&sideLabels=9da7b3&currStreakNum=e6edf3&sideNums=e6edf3&dates=9da7b3">
-  <img height="150" alt="Contribution streak" src="https://streak-stats.demolab.com?user=bunnybot1121&hide_border=true&theme=default&ring=8250df&fire=8250df&currStreakLabel=8250df">
-</picture>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=bunnybot1121&bg_color=0d1117&color=a371f7&line=8250df&point=ffffff&area=true&area_color=8250df&hide_border=true&custom_title=Contribution%20activity">
-  <img alt="Contribution activity graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bunnybot1121&bg_color=ffffff&color=8250df&line=8250df&point=1f2328&area=true&area_color=8250df&hide_border=true&custom_title=Contribution%20activity">
-</picture>
-
-</div>
-
-> [!TIP]
-> **Open to** internships, collaborations and hackathon teams in robotics, IoT and civic tech. The fastest way to reach me is [LinkedIn](https://linkedin.com/in/sachinyadav1121).
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3500&pause=2500&color=8957E5&center=true&width=480&height=36&vCenter=true&repeat=true&lines=Thanks+for+stopping+by.;Let's+build+something+real." alt="Thanks for stopping by. Let's build something real."/>
-
+<sub>Reach me on <a href="https://linkedin.com/in/sachinyadav1121">LinkedIn</a> · <a href="https://sachin-0.vercel.app">Portfolio</a> · Updated December 2026</sub>
 
 </div>
