@@ -57,7 +57,7 @@ I'm a robotics nerd at heart. Most of what I build ends with a motor spinning, a
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#8250df','primaryTextColor':'#ffffff','primaryBorderColor':'#6639ba','lineColor':'#8b949e','secondaryColor':'#a371f7','tertiaryColor':'#ffffff'}}}%%
 mindmap
-  root((Chintu))
+  root((Sachin))
     Robotics
       ESP32 rigs
       Sensors and IMU
