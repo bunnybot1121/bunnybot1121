@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Sachin Yadav, Full-Stack Developer, Robotics and IoT, Civic Tech</title>
+<desc id="d">Three rovers and a drone patrol around his name while a LiDAR, IMU, ultrasonic sensor, gas sensor and LCD report over an MQTT bus.</desc>
+<style>
+text{font-family:'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace}
+:root{--ink:#1f2328;--dim:#57606a;--p:#8250df;--t:#1b7c83;--a:#bf8700;--panel:#f6f8fa;--line:#8b949e}
+.name{fill:var(--ink)} .sub{fill:var(--dim)} .lab{fill:var(--dim);font-size:10px;text-anchor:middle;letter-spacing:1}
+.track{stroke:var(--p);stroke-opacity:.45;fill:none}
+.floor{fill:url(#dots)} .dot{fill:var(--line);opacity:.35}
+.dk{fill:#1f2328} .eye{fill:#fff} .led{fill:#ff4d6d}
+.mod{fill:var(--panel);stroke:var(--p);stroke-width:1.3}
+.moda{fill:var(--panel);stroke:var(--a);stroke-width:1.3}
+.ring{fill:none;stroke:var(--t);stroke-opacity:.55;stroke-width:1}
+.thin{stroke:var(--line);stroke-width:.9;fill:none}
+.lcd{fill:#cfe8b0} .lcdt{fill:#1d3a1a;font-size:6.5px}
+.bus{stroke:var(--p);stroke-opacity:.5;stroke-width:1;fill:none;stroke-dasharray:2 4}
+@media (prefers-color-scheme: dark){
+:root{--ink:#e6edf3;--dim:#9da7b3;--p:#a371f7;--t:#39c5cf;--a:#e3b341;--panel:#161b22;--line:#6e7681}
+.dk{fill:#0d1117} .lcd{fill:#1c3a22} .lcdt{fill:#7ee787}}
+</style>
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" class="dot"/></pattern>
+<clipPath id="imuClip"><circle r="11.5"/></clipPath>
+<g id="wh"><circle r="5" class="dk" stroke="#8b949e" stroke-width="1"/><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.35s" repeatCount="indefinite"/><line x1="-4" y1="0" x2="4" y2="0" stroke="#8b949e" stroke-width="1.2"/><line x1="0" y1="-4" x2="0" y2="4" stroke="#8b949e" stroke-width="1.2"/></g></g>
+
+<!-- lead rover: antenna, status LED, sonar pings -->
+<g id="rover"><g transform="translate(0,-13)">
+  <line x1="-7" y1="-9" x2="-7" y2="-16" stroke="#8b949e" stroke-width="1.5"/>
+  <circle cx="-7" cy="-17" r="2.2" class="led"><animate attributeName="opacity" values="1;0.15;1" dur="1.2s" repeatCount="indefinite"/></circle>
+  <rect x="-15" y="-9" width="30" height="16" rx="5" fill="currentColor"/>
+  <rect x="3" y="-6" width="10" height="8" rx="3" class="dk"/>
+  <circle cx="8" cy="-2" r="1.8" class="eye"/>
+  <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+    <path d="M18,-5 q3,5 0,10"><animate attributeName="opacity" values="0;1;0" dur="1.4s" repeatCount="indefinite"/></path>
+    <path d="M22,-8 q5,8 0,16"><animate attributeName="opacity" values="0;1;0" dur="1.4s" begin="0.25s" repeatCount="indefinite"/></path>
+  </g>
+  <use href="#wh" x="-8" y="8"/><use href="#wh" x="8" y="8"/>
+</g></g>
+
+<!-- scout: LiDAR puck + scan cone -->
+<g id="scout"><g transform="translate(0,-13)">
+  <path d="M15,-2 L56,-17 L56,13 Z" fill="currentColor" opacity=".13"><animate attributeName="opacity" values=".05;.2;.05" dur="1.8s" repeatCount="indefinite"/></path>
+  <rect x="-15" y="-8" width="30" height="15" rx="4" fill="currentColor"/>
+  <rect x="-9" y="-12" width="12" height="4" rx="1.5" class="dk"/>
+  <ellipse cx="-3" cy="-15" rx="7" ry="2.4" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <circle cy="-15" r="1.3" class="led"><animate attributeName="cx" values="-9;3;-9" dur="0.9s" repeatCount="indefinite"/></circle>
+  <rect x="5" y="-4" width="8" height="6" rx="2" class="dk"/>
+  <circle cx="9" cy="-1" r="1.4" class="eye"/>
+  <use href="#wh" x="-8" y="7"/><use href="#wh" x="8" y="7"/>
+</g></g>
+
+<!-- hauler: swinging arm + gripper -->
+<g id="hauler"><g transform="translate(0,-13)">
+  <rect x="-18" y="-7" width="36" height="14" rx="4" fill="currentColor"/>
+  <rect x="-14" y="-4" width="9" height="8" rx="2" class="dk"/>
+  <circle cx="-9.5" cy="0" r="1.2" class="eye"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
+  <g transform="translate(8,-7)"><g>
+    <animateTransform attributeName="transform" type="rotate" values="-25;28;-25" dur="3.2s" repeatCount="indefinite"/>
+    <line x1="0" y1="0" x2="11" y2="-10" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M9,-14 l5,2 M9,-6 l5,-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+  </g></g>
+  <use href="#wh" x="-10" y="7"/><use href="#wh" x="10" y="7"/>
+</g></g>
+
+<!-- drone: spinning rotors + downward scan -->
+<g id="drone">
+  <path d="M-6,3 L0,26 L6,3 Z" fill="currentColor" opacity=".12"><animate attributeName="opacity" values=".04;.18;.04" dur="1.5s" repeatCount="indefinite"/></path>
+  <path d="M-8,-1 L-17,-6 M8,-1 L17,-6" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round"/>
+  <ellipse cx="-17" cy="-8" rx="7" ry="1.3" fill="currentColor" opacity=".6"><animate attributeName="rx" values="7;2;7" dur="0.16s" repeatCount="indefinite"/></ellipse>
+  <ellipse cx="17" cy="-8" rx="7" ry="1.3" fill="currentColor" opacity=".6"><animate attributeName="rx" values="2;7;2" dur="0.16s" repeatCount="indefinite"/></ellipse>
+  <ellipse cx="0" cy="0" rx="10" ry="4.5" fill="currentColor"/>
+  <circle cx="0" cy="2.5" r="2" class="dk"/>
+  <circle cx="6" cy="-1" r="1.3" class="led"><animate attributeName="opacity" values="1;.1;1" dur="0.8s" repeatCount="indefinite"/></circle>
+</g>
+</defs>
+
+<!-- lab floor + track -->
+<path class="floor" d="M100,40 H800 A40,40 0 0 1 840,80 V260 A40,40 0 0 1 800,300 H100 A40,40 0 0 1 60,260 V80 A40,40 0 0 1 100,40 Z"/>
+<path class="track" stroke-width="1.5" stroke-dasharray="3 7" stroke-linecap="round" d="M100,40 H800 A40,40 0 0 1 840,80 V260 A40,40 0 0 1 800,300 H100 A40,40 0 0 1 60,260 V80 A40,40 0 0 1 100,40 Z"/>
+
+<!-- name -->
+<text x="450" y="168" text-anchor="middle" font-size="44" font-weight="800" class="name" letter-spacing="1">SACHIN YADAV</text>
+<text x="450" y="198" text-anchor="middle" font-size="14" class="sub" letter-spacing="2">FULL-STACK DEVELOPER · ROBOTICS &amp; IoT · CIVIC TECH</text>
+
+<!-- LiDAR radar (left) -->
+<g transform="translate(132,170)">
+  <circle r="30" class="ring"/><circle r="20" class="ring"/><circle r="10" class="ring"/>
+  <path d="M-30,0 H30 M0,-30 V30" class="thin" opacity=".6"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/>
+    <path d="M0,0 L30,0 A30,30 0 0 0 25.98,-15 Z" fill="var(--t)" opacity=".28"/>
+    <line x1="0" y1="0" x2="30" y2="0" stroke="var(--t)" stroke-width="1.4"/>
+  </g>
+  <circle cx="6" cy="18" r="2.2" fill="var(--a)" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;.6;1" dur="4s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="-12" cy="10" r="2.2" fill="var(--a)" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;.6;1" dur="4s" begin="1.56s" repeatCount="indefinite"/></circle>
+  <circle cx="14" cy="-14" r="2.2" fill="var(--a)" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;.6;1" dur="4s" begin="3.5s" repeatCount="indefinite"/></circle>
+</g>
+<text x="132" y="212" class="lab">LIDAR</text>
+
+<!-- MQ-2 gas sensor + safety gate (right) -->
+<g transform="translate(755,170)">
+  <rect x="-18" y="-22" width="36" height="44" rx="4" class="moda"/>
+  <circle cx="0" cy="-6" r="11" fill="var(--ink)" fill-opacity=".08" stroke="var(--line)" stroke-width="1"/>
+  <circle cx="0" cy="-6" r="7" class="thin"/>
+  <path d="M-7,-6 H7 M0,-13 V1 M-5,-11 L5,-1 M5,-11 L-5,-1" class="thin"/>
+  <path d="M-9,22 v4 M-3,22 v4 M3,22 v4 M9,22 v4" stroke="var(--line)" stroke-width="1.4"/>
+  <circle cx="0" cy="14" r="2" fill="var(--a)"><animate attributeName="opacity" values=".4;1;.4" dur="2s" repeatCount="indefinite"/></circle>
+  <circle cx="-4" cy="-24" r="2" fill="var(--line)" opacity="0"><animate attributeName="cy" values="-24;-46" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="4" cy="-24" r="1.6" fill="var(--line)" opacity="0"><animate attributeName="cy" values="-24;-46" dur="2.4s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="0" cy="-24" r="2.4" fill="var(--line)" opacity="0"><animate attributeName="cy" values="-24;-46" dur="2.4s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="2.4s" begin="1.6s" repeatCount="indefinite"/></circle>
+  <!-- level bars: spike near the end of each 10 s cycle -->
+  <g transform="translate(26,12)">
+    <g><animateTransform attributeName="transform" type="scale" values="1 .3;1 .3;1 .45;1 .45;1 .3;1 .3" keyTimes="0;.66;.7;.88;.92;1" dur="10s" repeatCount="indefinite"/><rect x="0" y="-22" width="3.5" height="22" rx="1">
+      <animate attributeName="fill" values="#2da44e;#2da44e;#f85149;#f85149;#2da44e;#2da44e" keyTimes="0;.66;.7;.88;.92;1" dur="10s" repeatCount="indefinite"/></rect></g>
+    <g><animateTransform attributeName="transform" type="scale" values="1 .42;1 .42;1 .7;1 .7;1 .42;1 .42" keyTimes="0;.66;.7;.88;.92;1" dur="10s" repeatCount="indefinite"/><rect x="5" y="-22" width="3.5" height="22" rx="1">
+      <animate attributeName="fill" values="#2da44e;#2da44e;#f85149;#f85149;#2da44e;#2da44e" keyTimes="0;.66;.7;.88;.92;1" dur="10s" repeatCount="indefinite"/></rect></g>
+    <g><animateTransform attributeName="transform" type="scale" values="1 .28;1 .28;1 1;1 1;1 .28;1 .28" keyTimes="0;.66;.7;.88;.92;1" dur="10s" repeatCount="indefinite"/><rect x="10" y="-22" width="3.5" height="22" rx="1">
+      <animate attributeName="fill" values="#2da44e;#2da44e;#f85149;#f85149;#2da44e;#2da44e" keyTimes="0;.66;.7;.88;.92;1" dur="10s" repeatCount="indefinite"/></rect></g>
+    <g><animateTransform attributeName="transform" type="scale" values="1 .18;1 .18;1 .9;1 .9;1 .18;1 .18" keyTimes="0;.66;.7;.88;.92;1" dur="10s" repeatCount="indefinite"/><rect x="15" y="-22" width="3.5" height="22" rx="1">
+      <animate attributeName="fill" values="#2da44e;#2da44e;#f85149;#f85149;#2da44e;#2da44e" keyTimes="0;.66;.7;.88;.92;1" dur="10s" repeatCount="indefinite"/></rect></g>
+  </g>
+</g>
+<text x="755" y="212" class="lab">MQ-2</text>
+<text x="755" y="226" text-anchor="middle" font-size="9" fill="#2da44e">gate armed<animate attributeName="opacity" calcMode="discrete" values="1;0;1" keyTimes="0;.7;.9" dur="10s" repeatCount="indefinite"/></text>
+<text x="755" y="226" text-anchor="middle" font-size="9" fill="#f85149" opacity="0">cmd blocked<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;.7;.9" dur="10s" repeatCount="indefinite"/></text>
+
+<!-- MQTT bus + packets -->
+<path class="bus" d="M315,213 H585 M315,213 V222 M405,213 V222 M495,213 V224 M585,213 V223"/>
+<circle r="2.2" fill="var(--p)"><animateMotion dur="3s" repeatCount="indefinite" path="M315,213 H585"/></circle>
+<circle r="2.2" fill="var(--t)"><animateMotion dur="4.2s" repeatCount="indefinite" path="M585,213 H315"/></circle>
+<circle r="2.2" fill="var(--a)"><animateMotion dur="5s" begin="1.3s" repeatCount="indefinite" path="M315,213 H585"/></circle>
+
+<!-- ESP32 -->
+<g transform="translate(315,234)">
+  <path d="M-20,-8 h-3 M-20,-3 h-3 M-20,2 h-3 M-20,7 h-3 M20,-8 h3 M20,-3 h3 M20,2 h3 M20,7 h3" stroke="var(--line)" stroke-width="1.4"/>
+  <rect x="-20" y="-12" width="40" height="24" rx="3" class="mod"/>
+  <rect x="-13" y="-6" width="14" height="12" rx="1.5" fill="var(--ink)" fill-opacity=".85"/>
+  <path d="M6,-7 h8 v4 h-8 v4 h8 v4 h-8" fill="none" stroke="var(--p)" stroke-width="1.2"/>
+  <circle cx="15" cy="8.5" r="1.6" fill="#2da44e"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+</g>
+<text x="315" y="262" class="lab">ESP32</text>
+
+<!-- IMU -->
+<g transform="translate(405,234)">
+  <g clip-path="url(#imuClip)"><g>
+    <animateTransform attributeName="transform" type="rotate" values="-12;10;-6;14;-12" dur="6s" repeatCount="indefinite"/>
+    <rect x="-16" y="-16" width="32" height="16" fill="var(--t)" opacity=".4"/>
+    <rect x="-16" y="0" width="32" height="16" fill="var(--a)" opacity=".4"/>
+    <line x1="-16" y1="0" x2="16" y2="0" stroke="var(--ink)" stroke-width="1"/>
+  </g></g>
+  <circle r="12" fill="none" stroke="var(--p)" stroke-width="1.3"/>
+  <path d="M-5,0 h10" stroke="var(--ink)" stroke-width="1.2"/>
+</g>
+<text x="405" y="262" class="lab">IMU</text>
+
+<!-- ultrasonic HC-SR04 -->
+<g transform="translate(495,234)">
+  <rect x="-22" y="-10" width="44" height="20" rx="3" class="mod"/>
+  <circle cx="-11" cy="0" r="6.5" fill="none" stroke="var(--t)" stroke-width="1.3"/>
+  <circle cx="11" cy="0" r="6.5" fill="none" stroke="var(--t)" stroke-width="1.3"/>
+  <circle cx="-11" cy="0" r="2.6" fill="var(--t)"/>
+  <circle cx="11" cy="0" r="2.6" fill="var(--t)"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+  <circle cx="-11" cy="0" r="6.5" fill="none" stroke="var(--t)" stroke-width="1"><animate attributeName="r" values="6.5;15" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.4s" repeatCount="indefinite"/></circle>
+</g>
+<text x="495" y="262" class="lab">SONAR</text>
+
+<!-- 16x2 LCD -->
+<g transform="translate(585,234)">
+  <rect x="-24" y="-11" width="48" height="22" rx="2.5" class="mod"/>
+  <rect x="-21" y="-8" width="42" height="16" rx="1" class="lcd"/>
+  <text x="-19" y="-1" class="lcdt" style="text-anchor:start">BUPI ready</text>
+  <text x="-19" y="6" class="lcdt" style="text-anchor:start">voice&gt;<tspan>_<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+</g>
+<text x="585" y="262" class="lab">LCD</text>
+
+<!-- drone patrol (above the name) -->
+<g style="color:var(--ink)">
+  <g><use href="#drone"/><animateMotion dur="14s" repeatCount="indefinite" path="M170,96 C300,76 600,76 730,96 C600,116 300,116 170,96 Z"/></g>
+</g>
+
+<!-- rovers: A and C clockwise outside the track, B counter-clockwise inside -->
+<g style="color:var(--p)"><g><use href="#rover"/><animateMotion dur="24s" repeatCount="indefinite" rotate="auto" path="M100,40 H800 A40,40 0 0 1 840,80 V260 A40,40 0 0 1 800,300 H100 A40,40 0 0 1 60,260 V80 A40,40 0 0 1 100,40 Z"/></g></g>
+<g style="color:var(--a)"><g><use href="#hauler"/><animateMotion dur="24s" begin="-12s" repeatCount="indefinite" rotate="auto" path="M100,40 H800 A40,40 0 0 1 840,80 V260 A40,40 0 0 1 800,300 H100 A40,40 0 0 1 60,260 V80 A40,40 0 0 1 100,40 Z"/></g></g>
+<g style="color:var(--t)"><g><use href="#scout"/><animateMotion dur="30s" begin="-15s" repeatCount="indefinite" rotate="auto" path="M100,40 A40,40 0 0 0 60,80 V260 A40,40 0 0 0 100,300 H800 A40,40 0 0 0 840,260 V80 A40,40 0 0 0 800,40 Z"/></g></g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4ODMzMWUwYS1mMDY0LTRlYWMtOTM2Mi1jMGRiNDMxNTI0N2IAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaB73n0ATEzTJnl2EIyfEJLkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0ODJhY2ExMS1kOGQ4LTRlMjMtYjRiYS05NTk0NTMyZjM0ZTZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNolqmbGpBFAaRXjy3bV+9DtQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggfn55PS7QyVkj/HBqDMpzb64hKPoLL+8plkc8Dbf+/oykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIrN6WJMXYxs2Ri28jI/hD8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFVXtzq0zdXOMECUQJmkzjnJyU5Jx0UW9XIMln7A0dk5ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTp5Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjg4MzMxZTBhLWYwNjQtNGVhYy05MzYyLWMwZGI0MzE1MjQ3Yi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM1MTVmYjg3LWRjZDEtNDExMC1hMTIzLWFmYmVhZjlhZDBhNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB+fnk9LtDJWSP8cGoMynNvriEo+gsv7ymWRzwNt/7+jKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggD/cROddIKN4LxQTAc7+7hj4Q43LesjHJTrJ5RLfgQ+6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg17+/zWLtwKQ528bs+RJJd5Ar5bH4HIf2Kvc6GqdEDhh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBA0oj3iNLbjBlVRcBX3HGGodWrU2vXfeq+4zOFmgW0gkXrrNXrjgs3UfqxQR/TbvWAE5eOV6IC1lLU6tDOfRMA=</c2pa:manifest></metadata></svg>
