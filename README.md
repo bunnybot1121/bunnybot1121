@@ -1,20 +1,26 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d1117,45:2d1b69,100:8250df&animation=twinkling&section=header&text=Sachin%20Yadav&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Robotics%20%26%20IoT%20%C2%B7%20Civic%20Tech&descSize=16&descAlignY=56&descColor=d2c4ff" alt="Sachin Yadav, Full-Stack Developer"/>
+<h1>Sachin Yadav</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1200&color=8957E5&center=true&width=540&height=44&vCenter=true&repeat=true&lines=ships+on+real+hardware.;teaches+ESP32s+to+listen.;turns+complaints+into+priorities.;hackathon+regular." alt="ships on real hardware, teaches ESP32s to listen, turns complaints into priorities"/>
+<p><b>Full-Stack Developer</b> · Robotics &amp; IoT · Civic Tech</p>
 
+<p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=8957E5&center=true&width=540&height=44&vCenter=true&repeat=true&lines=ships+on+real+hardware.;teaches+ESP32s+to+listen.;turns+complaints+into+priorities.;hackathon+regular." alt="ships on real hardware, teaches ESP32s to listen, turns complaints into priorities"/>
+</p>
+
+<p>
 <a href="https://sachin-0.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sachin--0.vercel.app-111827?style=flat-square" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/sachinyadav1121"><img src="https://img.shields.io/badge/LinkedIn-sachinyadav1121-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/bunnybot1121?tab=followers"><img src="https://img.shields.io/github/followers/bunnybot1121?label=Followers&style=flat-square&logo=github&color=8250df" alt="Followers"/></a>
+</p>
 
-<br/>
-
+<p>
 <a href="#featured-work"><img src="https://img.shields.io/badge/Work-8250df?style=flat-square" alt="Work"/></a>
 <a href="#how-it-works"><img src="https://img.shields.io/badge/How_it_works-8250df?style=flat-square" alt="How it works"/></a>
 <a href="#skills"><img src="https://img.shields.io/badge/Skills-8250df?style=flat-square" alt="Skills"/></a>
 <a href="#milestones"><img src="https://img.shields.io/badge/Milestones-8250df?style=flat-square" alt="Milestones"/></a>
 <a href="#activity"><img src="https://img.shields.io/badge/Activity-8250df?style=flat-square" alt="Activity"/></a>
+</p>
 
 </div>
 
@@ -240,6 +246,5 @@ timeline
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3500&pause=2500&color=8957E5&center=true&width=480&height=36&vCenter=true&repeat=true&lines=Thanks+for+stopping+by.;Let's+build+something+real." alt="Thanks for stopping by. Let's build something real."/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:8250df,55:2d1b69,100:0d1117&section=footer&animation=twinkling" alt=""/>
 
 </div>
